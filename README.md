@@ -1,4 +1,4 @@
-UPDATE 11/27/26 
+UPDATE 11/30/26 
 Hey everyone the v1.43.5 is still experiencing a delay we are trying our best to push this update out however building is failing. we do not know when it will release it may be random so keep checking in or check in next week for the new update. thank you for your patience.
 
 # Fileify

@@ -1,4 +1,4 @@
-UPDATE 11/30/26 
+UPDATE 12/3/26 
 Hey everyone the v1.43.5 update is finally fixed. however we have not started the build yet because due to the inconvenience we are dropping new features with this update instead of the 1.43.5 making this version 1.44.0! and we dont want to leave everyone on a cliffhanger so here are the new features in the update!
 -Add accounts! add separate accounts for different people included with edit options
 This will release on 12/10/26 stay tuned! and our apologizes for the inconvenience  
